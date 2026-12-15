@@ -94,6 +94,80 @@ footer .copyright{border-top-color:#ffffff25;color:#d6bda8}
 ::selection{background:#f7d69d;color:#542c19}
 .galleryTop{justify-content:flex-start}
 
+
+/* Ultra-modern course discovery experience */
+:root{--warm-cream:#fff9ef;--warm-orange:#d96e1c;--warm-terracotta:#a94b2b;--warm-green:#2f765d;--warm-ink:#35271f}
+.courses-section{background:linear-gradient(180deg,#fffdf8 0%,#fff7ea 58%,#fffdf7 100%);overflow:hidden}
+.course-heading{max-width:850px;margin-bottom:28px}
+.course-heading h2{font-size:clamp(2.2rem,4.3vw,3.35rem);letter-spacing:-.055em}
+.course-heading p{font-size:1.03rem;max-width:700px;margin:0 auto}
+.course-heading-note{display:inline-flex;align-items:center;gap:9px;margin-top:18px;padding:8px 14px;border:1px solid #efddc3;background:#fffaf1;border-radius:99px;color:#75543d;font-size:.83rem;font-weight:700}
+.course-heading-note span{color:#d66b1b;font-size:1.1rem}
+.course-explorer{max-width:1000px;margin:0 auto 28px;padding:18px;background:#fff;border:1px solid #f0e2d0;border-radius:22px;box-shadow:0 15px 45px #71411b0b}
+.course-search-wrap{position:relative;max-width:540px;margin:0 auto 15px}
+.course-search-wrap input{width:100%;height:49px;border:1px solid #eadac5;background:#fffdf9;border-radius:14px;padding:0 44px;color:#3e3025;outline:none}
+.course-search-wrap input:focus{border-color:#d8782a;box-shadow:0 0 0 4px #edb16d28}
+.search-symbol{position:absolute;left:15px;top:4px;font-size:1.7rem;color:#b56a32;pointer-events:none}
+.clear-search{position:absolute;right:9px;top:8px;width:32px;height:32px;border:0;border-radius:9px;background:#f7efe4;color:#80583d;font-size:1.25rem;cursor:pointer;display:none}
+.clear-search.visible{display:block}
+.course-filter-row{display:flex;justify-content:center;gap:8px;flex-wrap:wrap}
+.filter-chip{border:1px solid #eadcc9;background:#fffaf2;color:#6d513d;padding:9px 13px;border-radius:99px;font-size:.82rem;font-weight:800;cursor:pointer;transition:background .2s,border-color .2s,transform .2s}
+.filter-chip:hover{border-color:#dc9859;transform:translateY(-1px)}
+.filter-chip.active{background:linear-gradient(110deg,#d96e1c,#a94b2b);border-color:transparent;color:white;box-shadow:0 7px 18px #b75b1e2b}
+.filter-chip span{display:inline-grid;place-items:center;margin-left:5px;width:20px;height:20px;border-radius:50%;background:#ffffff30;font-size:.7rem}
+.course-results-line{display:flex;justify-content:space-between;gap:12px;max-width:900px;margin:15px auto 0;padding-top:13px;border-top:1px solid #f0e4d4;color:#775f4c;font-size:.78rem;font-weight:700}
+.course-results-tip{color:#9b8979;font-weight:500}
+.detailed-course-grid{grid-template-columns:repeat(3,minmax(0,1fr));gap:19px;align-items:stretch}
+.course-card{min-height:0;padding:22px 22px 18px;border:1px solid #efdfca;border-radius:22px;background:linear-gradient(160deg,#fff 0%,#fffdf9 75%,#fff8ed 100%);box-shadow:0 10px 28px #75401b0b;display:flex;flex-direction:column;gap:0;position:relative;isolation:isolate}
+.course-card[hidden]{display:none!important}
+.course-card:after{content:"";position:absolute;inset:0 0 auto;height:4px;border-radius:22px 22px 0 0;background:linear-gradient(90deg,#e17a23,#b9532e,#398269);opacity:.85}
+.course-card:before{content:"";position:absolute;z-index:-1;right:-55px;top:-60px;width:150px;height:150px;border-radius:50%;background:#f9e6c8;opacity:.35;transition:transform .3s}
+.course-card:hover{transform:translateY(-6px);border-color:#e5bd91;box-shadow:0 20px 48px #75401b18}
+.course-card:hover:before{transform:scale(1.35)}
+.course-card-top{display:flex;align-items:center;justify-content:space-between;gap:8px;margin:5px 0 12px}
+.course-card .ico{width:50px;height:50px;flex:0 0 50px;margin:0;border:1px solid #f1e2ce;border-radius:16px;background:linear-gradient(135deg,#fff0d9,#eaf3e9);font-size:1.45rem}
+.course-level{border:1px solid #e6ebd9;background:#f3f7ed;color:#487052;padding:5px 9px;border-radius:99px;font-size:.66rem;line-height:1.35;font-weight:800;text-align:center}
+.course-card h3{font-size:1.12rem;line-height:1.35;letter-spacing:-.02em;margin:0 0 8px;color:#63351f;position:relative}
+.course-intro{font-size:.88rem!important;color:#75675b!important;line-height:1.62;margin:0 0 14px!important;min-height:68px}
+.course-tags{display:flex;flex-wrap:wrap;gap:6px;margin:0 0 13px}
+.course-tags span{font-size:.68rem;font-weight:750;padding:5px 8px;border-radius:7px;background:#f8eee0;color:#895631}
+.course-tags span:nth-child(2){background:#edf4e9;color:#477052}
+.course-tags span:nth-child(3){background:#f8e9e2;color:#9a5438}
+.course-details{border-top:1px solid #f0e4d5;border-bottom:1px solid #f0e4d5;padding:11px 0;margin:0 0 14px}
+.course-details summary{list-style:none;display:flex;align-items:center;justify-content:space-between;gap:9px;color:#b65a22;font-size:.82rem;font-weight:850;cursor:pointer}
+.course-details summary::-webkit-details-marker{display:none}
+.course-details summary:after{content:"＋";display:grid;place-items:center;width:24px;height:24px;border-radius:8px;background:#fff0da;color:#a65322;font-size:1rem;flex:none}
+.course-details[open] summary:after{content:"−";background:#eaf3e9;color:#397454}
+.course-detail-body{padding:12px 2px 2px;color:#6c5d51;font-size:.81rem;line-height:1.62;animation:detailIn .22s ease-out}
+.course-detail-body h4{margin:8px 0 6px;color:#6d3e24;font-size:.82rem}
+.course-detail-body ul{padding-left:18px;margin:4px 0 10px}
+.course-detail-body li{margin:4px 0}
+.course-detail-body p{margin:5px 0 9px!important;color:#6c5d51!important;font-size:.81rem!important}
+.course-detail-body .course-for{padding:9px 10px;border-radius:10px;background:#f5f7ed;color:#526848!important}
+.course-ask{width:100%;margin-top:auto;border:0;border-radius:12px;padding:12px 14px;background:linear-gradient(110deg,#d96e1c,#ad4d2b);color:#fff;font-size:.82rem;font-weight:850;text-align:left;display:flex;justify-content:space-between;align-items:center;cursor:pointer;box-shadow:0 7px 16px #b65b2020;transition:transform .2s,filter .2s}
+.course-ask:hover{transform:translateY(-2px);filter:brightness(1.05)}
+.course-ask span{font-size:1rem}
+.no-course-results{margin:25px auto;padding:34px;text-align:center;border:1px dashed #e4c9a9;border-radius:18px;background:#fffaf2;color:#755b45}
+.no-course-results[hidden]{display:none}
+.no-course-results>div{font-size:2rem}
+.no-course-results strong{display:block;color:#693b22;font-size:1.05rem}
+.no-course-results p{margin:6px 0 0;font-size:.85rem}
+.course-footer-cta{margin:34px 0 4px;padding:24px 28px;border-radius:23px;background:linear-gradient(110deg,#fff0d9,#f8e6cf 52%,#e8f1e5);border:1px solid #efddc6;display:flex;align-items:center;justify-content:space-between;gap:22px}
+.course-footer-kicker{font-size:.68rem;font-weight:900;letter-spacing:.15em;color:#b76025}
+.course-footer-cta h3{margin:6px 0;color:#63351f;font-size:1.35rem;letter-spacing:-.03em}
+.course-footer-cta p{margin:0;color:#766658;font-size:.86rem}
+.course-footer-cta .btn{flex:none}
+.galleryTile img{transition:transform .55s cubic-bezier(.2,.7,.2,1),filter .3s}
+.galleryTile:hover img{filter:saturate(1.08)}
+.heroCampusPhoto{transition:transform .6s cubic-bezier(.2,.7,.2,1),box-shadow .3s}
+.heroCampusPhoto:hover{transform:translateY(-4px) scale(1.012)}
+.metric{transition:transform .2s}
+.metric:hover{transform:translateY(-3px)}
+@keyframes detailIn{from{opacity:0;transform:translateY(-4px)}to{opacity:1;transform:translateY(0)}}
+@media(max-width:1000px){.detailed-course-grid{grid-template-columns:repeat(2,minmax(0,1fr))}.course-footer-cta{align-items:flex-start}}
+@media(max-width:650px){.course-explorer{padding:13px;border-radius:17px}.course-filter-row{justify-content:flex-start;flex-wrap:nowrap;overflow-x:auto;padding:2px 0 8px;scrollbar-width:thin}.filter-chip{white-space:nowrap}.course-results-line{font-size:.72rem}.course-results-tip{display:none}.detailed-course-grid{grid-template-columns:1fr;gap:14px}.course-intro{min-height:0}.course-card{padding:19px}.course-footer-cta{display:block;padding:21px}.course-footer-cta .btn{margin-top:15px}}
+@media(prefers-reduced-motion:reduce){.course-card,.metric,.galleryTile img,.heroCampusPhoto{transition:none!important}.course-detail-body{animation:none}}
+
 </style>
 </head>
 <body>
@@ -105,20 +179,141 @@ footer .copyright{border-top-color:#ffffff25;color:#d6bda8}
 <main>
 <section class="hero" id="home"><div class="wrap heroGrid"><div><div class="pill"><i></i> COMPUTER EDUCATION • SINCE 1995</div><h1>Skills for today.<br><em>Confidence for tomorrow.</em></h1><p>Learn computer skills, programming, accounting, AI and modern technology with practical guidance at Itech Computer Education, Falakata.</p><div class="actions"><a class="btn light" href="#courses">Explore Courses →</a><a class="btn outline" href="#contact">Talk to Itech</a></div></div><div class="heroArt"><img class="heroCampusPhoto" src="/modern-computer-lab.webp" alt="Students learning in a modern Itech computer lab"><div class="bubble b1">💻 Practical Learning<small>Build real-world skills</small></div><div class="bubble b2">🚀 Start your journey<small>One skill at a time</small></div></div></div></section>
 <div class="metrics"><div class="wrap metricGrid"><div class="metric"><strong>Since 1995</strong><span>A legacy of learning</span></div><div class="metric"><strong>9,500+</strong><span>Students trained</span></div><div class="metric"><strong>12+ Courses</strong><span>Explore your path</span></div><div class="metric"><strong>All Levels</strong><span>Beginner to advanced</span></div></div></div>
-<section id="courses"><div class="wrap"><div class="heading"><div class="eyebrow">LEARN SOMETHING THAT MOVES YOU FORWARD</div><h2>Find the course that fits your future</h2><p>From computer basics to advanced technology, choose a learning path that matches your goals.</p></div><div class="courseGrid">
-<article class="course"><div class="ico">🖥️</div><h3>Basic Computer & MS Office</h3><p>Windows, Word, Excel, PowerPoint, internet and everyday computer skills.</p><a href="#contact">Ask about this course →</a></article>
-<article class="course"><div class="ico">📒</div><h3>Tally with GST</h3><p>Accounting entries, inventory, GST basics and business bookkeeping.</p><a href="#contact">Ask about this course →</a></article>
-<article class="course"><div class="ico">📊</div><h3>Advanced Excel</h3><p>Formulas, functions, charts, data analysis and productivity tools.</p><a href="#contact">Ask about this course →</a></article>
-<article class="course"><div class="ico">🐍</div><h3>Python Programming</h3><p>Learn coding fundamentals, problem-solving and practical projects.</p><a href="#contact">Ask about this course →</a></article>
-<article class="course"><div class="ico">⌨️</div><h3>C Programming</h3><p>Programming logic, variables, conditions, loops, arrays and functions.</p><a href="#contact">Ask about this course →</a></article>
-<article class="course"><div class="ico">🌐</div><h3>Web Designing</h3><p>Create responsive websites using HTML, CSS and modern web practices.</p><a href="#contact">Ask about this course →</a></article>
-<article class="course"><div class="ico">🤖</div><h3>AI for Office Work</h3><p>Use AI tools for documents, spreadsheets, research and office productivity.</p><a href="#contact">Ask about this course →</a></article>
-<article class="course"><div class="ico">🎓</div><h3>DOEACC / NIELIT O Level</h3><p>Structured computer education aligned with the O Level programme.</p><a href="#contact">Ask about this course →</a></article>
-<article class="course"><div class="ico">📜</div><h3>DCA, ADCA, CITA, DITA & ADITA</h3><p>Diploma and certificate programmes for a strong computer foundation.</p><a href="#contact">Ask about this course →</a></article>
-<article class="course"><div class="ico">🧩</div><h3>Coding for Kids</h3><p>A friendly introduction to coding, creativity and computational thinking.</p><a href="#contact">Ask about this course →</a></article>
-<article class="course"><div class="ico">🛠️</div><h3>Visual Basic</h3><p>Programming concepts and desktop application development skills.</p><a href="#contact">Ask about this course →</a></article>
-<article class="course"><div class="ico">🦾</div><h3>IoT & Robotics</h3><p>Discover sensors, connected devices, automation and hands-on projects.</p><a href="#contact">Ask about this course →</a></article>
-</div></div></section>
+<section id="courses" class="courses-section">
+  <div class="wrap">
+    <div class="heading course-heading">
+      <div class="eyebrow">LEARN • PRACTISE • GROW</div>
+      <h2>Choose a skill. Build your next opportunity.</h2>
+      <p>স্কুলের পড়ুয়া, নতুন শিক্ষার্থী, চাকরিপ্রার্থী এবং কর্মরত পেশাজীবী—সবার জন্য হাতে-কলমে কম্পিউটার শিক্ষা।</p>
+      <div class="course-heading-note"><span>✦</span> Explore the course details, topics and practical learning outcomes below.</div>
+    </div>
+    <div class="course-explorer">
+      <div class="course-search-wrap">
+        <span class="search-symbol" aria-hidden="true">⌕</span>
+        <input id="courseSearch" type="search" placeholder="Search courses, skills or topics..." aria-label="Search courses">
+        <button type="button" id="clearCourseSearch" class="clear-search" aria-label="Clear search">×</button>
+      </div>
+      <div class="course-filter-row" id="courseFilters" aria-label="Filter courses by category">
+        <button type="button" class="filter-chip active" data-filter="all" aria-pressed="true">All courses <span>12</span></button>
+        <button type="button" class="filter-chip" data-filter="office" aria-pressed="false">Office skills</button>
+        <button type="button" class="filter-chip" data-filter="accounts" aria-pressed="false">Accounts</button>
+        <button type="button" class="filter-chip" data-filter="programming" aria-pressed="false">Programming</button>
+        <button type="button" class="filter-chip" data-filter="web-ai" aria-pressed="false">Web &amp; AI</button>
+        <button type="button" class="filter-chip" data-filter="diploma" aria-pressed="false">Diploma &amp; O Level</button>
+        <button type="button" class="filter-chip" data-filter="kids-tech" aria-pressed="false">Kids &amp; new technology</button>
+      </div>
+      <div class="course-results-line"><span id="courseCount" aria-live="polite">Showing all 12 learning programmes</span><span class="course-results-tip">Select “Explore syllabus” to see more.</span></div>
+    </div>
+    <div class="courseGrid detailed-course-grid" id="courseGrid">
+      <article class="course course-card" data-category="office" data-search="basic computer ms office windows word excel powerpoint typing internet email beginner">
+        <div class="course-card-top"><div class="ico">🖥️</div><span class="course-level">Beginner friendly</span></div><h3>Basic Computer &amp; MS Office</h3>
+        <p class="course-intro">Build confidence using a computer for study, office work and everyday digital tasks.</p><div class="course-tags"><span>Computer basics</span><span>Office tools</span><span>Practical</span></div>
+        <details class="course-details"><summary>Explore syllabus &amp; learning outcomes</summary><div class="course-detail-body">
+          <h4>What you will learn</h4><ul><li>Computer fundamentals, parts of a computer and safe operation.</li><li>Windows, files, folders and everyday computer management.</li><li>MS Word for letters, applications, formatting and documents.</li><li>MS Excel for data entry, tables, basic formulas and calculations.</li><li>PowerPoint presentations, internet browsing and email basics.</li></ul>
+          <h4>Practical work</h4><p>Create a formatted document, a simple calculation sheet, a presentation and an email with an attachment.</p>
+          <p class="course-for"><strong>Suitable for:</strong> Beginners, school students, job seekers and anyone starting with computers.</p>
+        </div></details><button type="button" class="course-ask" data-course="Basic Computer & MS Office">Enquire about this course <span>↗</span></button>
+      </article>
+      <article class="course course-card" data-category="accounts" data-search="tally gst accounting bookkeeping ledger voucher sales purchase inventory tax business">
+        <div class="course-card-top"><div class="ico">📒</div><span class="course-level">Business skills</span></div><h3>Tally with GST</h3>
+        <p class="course-intro">Understand day-to-day business accounting and learn to maintain digital books of accounts.</p><div class="course-tags"><span>Accounting</span><span>GST basics</span><span>Inventory</span></div>
+        <details class="course-details"><summary>Explore syllabus &amp; learning outcomes</summary><div class="course-detail-body">
+          <h4>What you will learn</h4><ul><li>Company creation and basic accounting setup.</li><li>Groups, ledgers and opening balances.</li><li>Payment, receipt, contra and journal vouchers.</li><li>Purchase, sales, debit note and credit note entries.</li><li>Stock groups, stock items and inventory records.</li><li>GST-related entries and commonly used reports.</li></ul>
+          <h4>Practical work</h4><p>Record sample transactions, maintain ledgers, enter purchase and sales bills, and review basic business reports.</p>
+          <p class="course-for"><strong>Suitable for:</strong> Students interested in accounts, office work, billing and small-business bookkeeping.</p>
+        </div></details><button type="button" class="course-ask" data-course="Tally with GST">Enquire about this course <span>↗</span></button>
+      </article>
+      <article class="course course-card" data-category="office" data-search="advanced excel formulas functions charts pivot table data analysis lookup reports spreadsheet">
+        <div class="course-card-top"><div class="ico">📊</div><span class="course-level">Skill upgrade</span></div><h3>Advanced Excel</h3>
+        <p class="course-intro">Turn everyday spreadsheets into organised, useful reports for office and business work.</p><div class="course-tags"><span>Formulas</span><span>Data analysis</span><span>Reports</span></div>
+        <details class="course-details"><summary>Explore syllabus &amp; learning outcomes</summary><div class="course-detail-body">
+          <h4>What you will learn</h4><ul><li>Important Excel functions and nested formulas.</li><li>IF, SUMIF, COUNTIF and lookup concepts.</li><li>Sorting, filtering, data validation and conditional formatting.</li><li>Charts, tables and PivotTable-based summaries.</li><li>Data cleaning and structured report preparation.</li></ul>
+          <h4>Practical work</h4><p>Prepare marksheets, attendance summaries, sales reports and useful office spreadsheets.</p>
+          <p class="course-for"><strong>Suitable for:</strong> Office staff, business users, students and learners who already know basic Excel.</p>
+        </div></details><button type="button" class="course-ask" data-course="Advanced Excel">Enquire about this course <span>↗</span></button>
+      </article>
+      <article class="course course-card" data-category="programming" data-search="python programming coding logic variables loops functions list dictionary files beginner project">
+        <div class="course-card-top"><div class="ico">🐍</div><span class="course-level">Beginner to intermediate</span></div><h3>Python Programming</h3>
+        <p class="course-intro">Learn programming step by step and develop the logic to create useful small applications.</p><div class="course-tags"><span>Python</span><span>Coding logic</span><span>Projects</span></div>
+        <details class="course-details"><summary>Explore syllabus &amp; learning outcomes</summary><div class="course-detail-body">
+          <h4>What you will learn</h4><ul><li>Python setup, syntax, variables and data types.</li><li>Input/output, operators and decision making.</li><li>Loops, strings, lists, tuples and dictionaries.</li><li>Functions, modules and basic error handling.</li><li>Working with files and organising program code.</li></ul>
+          <h4>Practical work</h4><p>Build logic exercises and small programs such as calculators, data-entry utilities and simple record tools.</p>
+          <p class="course-for"><strong>Suitable for:</strong> Students, beginners in coding and learners preparing for further software development.</p>
+        </div></details><button type="button" class="course-ask" data-course="Python Programming">Enquire about this course <span>↗</span></button>
+      </article>
+      <article class="course course-card" data-category="programming" data-search="c programming language algorithm variables operators conditions loops arrays functions strings">
+        <div class="course-card-top"><div class="ico">⌨️</div><span class="course-level">Programming foundation</span></div><h3>C Programming</h3>
+        <p class="course-intro">Develop strong programming fundamentals and learn how to solve problems with code.</p><div class="course-tags"><span>C language</span><span>Problem solving</span><span>Logic</span></div>
+        <details class="course-details"><summary>Explore syllabus &amp; learning outcomes</summary><div class="course-detail-body">
+          <h4>What you will learn</h4><ul><li>Program structure, data types, variables and operators.</li><li>Conditions, switch statements and loops.</li><li>Arrays, strings and user-defined functions.</li><li>Basic pointers and structured programming concepts.</li><li>Compiling, testing and debugging simple programs.</li></ul>
+          <h4>Practical work</h4><p>Write programs for calculations, patterns, marks processing and simple data tasks.</p>
+          <p class="course-for"><strong>Suitable for:</strong> Students who want to understand programming logic and computer science fundamentals.</p>
+        </div></details><button type="button" class="course-ask" data-course="C Programming">Enquire about this course <span>↗</span></button>
+      </article>
+      <article class="course course-card" data-category="web-ai" data-search="web designing html css responsive website javascript forms hosting design">
+        <div class="course-card-top"><div class="ico">🌐</div><span class="course-level">Create for the web</span></div><h3>Web Designing</h3>
+        <p class="course-intro">Plan and build attractive, mobile-friendly websites using the core technologies of the web.</p><div class="course-tags"><span>HTML</span><span>CSS</span><span>Responsive design</span></div>
+        <details class="course-details"><summary>Explore syllabus &amp; learning outcomes</summary><div class="course-detail-body">
+          <h4>What you will learn</h4><ul><li>How websites work and how pages are structured.</li><li>HTML headings, text, links, images, tables and forms.</li><li>CSS colours, typography, spacing, layouts and responsive design.</li><li>Introduction to JavaScript for simple page interactions.</li><li>Website testing and the basics of publishing a site.</li></ul>
+          <h4>Practical work</h4><p>Create a personal profile page, a course information page and a responsive multi-section website.</p>
+          <p class="course-for"><strong>Suitable for:</strong> Students, creative learners and beginners interested in website creation.</p>
+        </div></details><button type="button" class="course-ask" data-course="Web Designing">Enquire about this course <span>↗</span></button>
+      </article>
+      <article class="course course-card" data-category="web-ai" data-search="artificial intelligence ai office work prompt writing documents emails excel research productivity presentations">
+        <div class="course-card-top"><div class="ico">🤖</div><span class="course-level">Modern office skills</span></div><h3>AI for Office Work</h3>
+        <p class="course-intro">Use AI tools thoughtfully to save time on everyday documents, spreadsheets and information work.</p><div class="course-tags"><span>AI tools</span><span>Prompting</span><span>Productivity</span></div>
+        <details class="course-details"><summary>Explore syllabus &amp; learning outcomes</summary><div class="course-detail-body">
+          <h4>What you will learn</h4><ul><li>AI basics and writing clear, useful prompts.</li><li>Drafting and improving letters, notices, emails and documents.</li><li>Getting help with spreadsheet formulas and data explanations.</li><li>Summarising information and planning presentations.</li><li>Checking AI output, protecting private information and using tools responsibly.</li></ul>
+          <h4>Practical work</h4><p>Complete guided office tasks such as drafting a notice, preparing a report outline and understanding spreadsheet formulas with AI assistance.</p>
+          <p class="course-for"><strong>Suitable for:</strong> Students, teachers, office staff, business owners and computer users.</p>
+        </div></details><button type="button" class="course-ask" data-course="AI for Office Work">Enquire about this course <span>↗</span></button>
+      </article>
+      <article class="course course-card" data-category="diploma" data-search="nielit doeacc o level it tools networking web designing programming certificate">
+        <div class="course-card-top"><div class="ico">🎓</div><span class="course-level">Structured programme</span></div><h3>NIELIT O Level</h3>
+        <p class="course-intro">A structured computer education programme with guided theory, practical learning and examination preparation.</p><div class="course-tags"><span>NIELIT</span><span>Practical work</span><span>Exam guidance</span></div>
+        <details class="course-details"><summary>Explore programme details</summary><div class="course-detail-body">
+          <h4>Learning support</h4><ul><li>Guidance through the applicable NIELIT O Level syllabus and modules.</li><li>Concept explanations and structured practice.</li><li>Practical assignments and lab-based learning.</li><li>Revision support and preparation for assessments.</li></ul>
+          <p class="course-for"><strong>Suitable for:</strong> Learners seeking a structured computer qualification. Ask Itech for the current syllabus, eligibility and batch information before admission.</p>
+        </div></details><button type="button" class="course-ask" data-course="DOEACC / NIELIT O Level">Enquire about this course <span>↗</span></button>
+      </article>
+      <article class="course course-card" data-category="diploma" data-search="dca adca cita dita adita diploma certificate computer application">
+        <div class="course-card-top"><div class="ico">📜</div><span class="course-level">Diploma &amp; certificate</span></div><h3>DCA, ADCA, CITA, DITA &amp; ADITA</h3>
+        <p class="course-intro">Choose a diploma or certificate pathway suited to your learning goals and current level.</p><div class="course-tags"><span>Computer applications</span><span>Foundation</span><span>Career learning</span></div>
+        <details class="course-details"><summary>Explore programme details</summary><div class="course-detail-body">
+          <h4>Learning areas</h4><ul><li>Computer fundamentals and operating system skills.</li><li>Office applications and practical computer work.</li><li>Internet and digital productivity.</li><li>Additional subjects according to the selected programme and current syllabus.</li></ul>
+          <p class="course-for"><strong>Important:</strong> Course subjects, duration and eligibility can differ between DCA, ADCA, CITA, DITA and ADITA. Contact Itech to receive the exact syllabus for the programme you choose.</p>
+        </div></details><button type="button" class="course-ask" data-course="DCA / ADCA / CITA / DITA / ADITA">Enquire about this course <span>↗</span></button>
+      </article>
+      <article class="course course-card" data-category="kids-tech" data-search="coding for kids children logic block coding games animation creative">
+        <div class="course-card-top"><div class="ico">🧩</div><span class="course-level">For young learners</span></div><h3>Coding for Kids</h3>
+        <p class="course-intro">A friendly introduction to computational thinking, creativity and the joy of making things with code.</p><div class="course-tags"><span>Logic</span><span>Creative projects</span><span>Kids</span></div>
+        <details class="course-details"><summary>Explore learning activities</summary><div class="course-detail-body">
+          <h4>Possible learning activities</h4><ul><li>Sequencing, patterns and step-by-step instructions.</li><li>Events, conditions and repetition through age-appropriate activities.</li><li>Beginner-friendly visual coding concepts.</li><li>Simple animations, games and creative mini-projects.</li></ul>
+          <p class="course-for"><strong>Batch availability:</strong> Please contact Itech to confirm the next batch, suitable age group and learning format.</p>
+        </div></details><button type="button" class="course-ask" data-course="Coding for Kids">Ask about batch availability <span>↗</span></button>
+      </article>
+      <article class="course course-card" data-category="programming" data-search="visual basic vb programming windows desktop application forms controls database">
+        <div class="course-card-top"><div class="ico">🛠️</div><span class="course-level">Application development</span></div><h3>Visual Basic</h3>
+        <p class="course-intro">Learn event-driven programming and the building blocks of Windows desktop applications.</p><div class="course-tags"><span>Visual Basic</span><span>Forms</span><span>Applications</span></div>
+        <details class="course-details"><summary>Explore syllabus &amp; learning outcomes</summary><div class="course-detail-body">
+          <h4>What you will learn</h4><ul><li>Programming environment and project structure.</li><li>Forms, controls, properties and events.</li><li>Variables, data types, conditions and loops.</li><li>Procedures, functions and validation.</li><li>Building small desktop application exercises.</li></ul>
+          <h4>Practical work</h4><p>Create simple form-based utilities such as data-entry screens and calculation tools.</p>
+          <p class="course-for"><strong>Suitable for:</strong> Learners who want to understand desktop application development.</p>
+        </div></details><button type="button" class="course-ask" data-course="Visual Basic">Enquire about this course <span>↗</span></button>
+      </article>
+      <article class="course course-card" data-category="kids-tech" data-search="iot robotics sensors electronics microcontroller automation coding projects">
+        <div class="course-card-top"><div class="ico">🦾</div><span class="course-level">Explore new technology</span></div><h3>IoT &amp; Robotics</h3>
+        <p class="course-intro">Discover how simple electronics, sensors and code can work together in connected projects.</p><div class="course-tags"><span>Sensors</span><span>Robotics</span><span>Hands-on concepts</span></div>
+        <details class="course-details"><summary>Explore learning activities</summary><div class="course-detail-body">
+          <h4>Possible learning activities</h4><ul><li>Introduction to sensors, electronic components and automation.</li><li>Understanding microcontrollers and connected devices.</li><li>Basic coding concepts for controlling simple outputs.</li><li>Planning and testing beginner-friendly prototypes.</li></ul>
+          <p class="course-for"><strong>Batch availability:</strong> Please contact Itech to confirm equipment, project format and the next available batch.</p>
+        </div></details><button type="button" class="course-ask" data-course="IoT & Robotics">Ask about batch availability <span>↗</span></button>
+      </article>
+    </div>
+    <div class="no-course-results" id="noCourseResults" hidden><div>🔎</div><strong>No matching course found</strong><p>Try another keyword or select “All courses”.</p></div>
+    <div class="course-footer-cta"><div><span class="course-footer-kicker">NEED HELP CHOOSING?</span><h3>Not sure which course is right for you?</h3><p>Tell us your education level and goal. We’ll help you find a suitable learning path.</p></div><a class="btn" href="#contact">Get course guidance <span>↗</span></a></div>
+  </div>
+</section>
 <section class="gallery" id="gallery"><div class="wrap"><div class="galleryTop"><div class="heading"><div class="eyebrow">LIFE AT ITECH</div><h2>Our campus, our learners, our moments</h2><p>Showcase your computer lab, classroom activities, student achievements and special events.</p></div></div>
 <div class="galleryGrid" id="galleryGrid">
 <div class="galleryTile"><div class="placeholder"><div><span>🏫</span>Institute & Campus</div></div><div class="tileLabel">Our Institute</div></div>
@@ -147,5 +342,52 @@ function bodyText(o){return `Name: ${o.name}\nMobile: ${o.phone}\nEmail: ${o.ema
 form.addEventListener('submit',e=>{e.preventDefault();const o=details();const subject=encodeURIComponent('Course Enquiry - Itech Computer Education');const body=encodeURIComponent(bodyText(o));window.location.href=`mailto:itechedu9@gmail.com?subject=${subject}&body=${body}`});
 document.getElementById('whatsappSend').addEventListener('click',()=>{if(!form.reportValidity())return;const o=details();window.open('https://wa.me/919933018091?text='+encodeURIComponent('Hello Itech Computer Education,\n'+bodyText(o)),'_blank')});
 async function loadPublicGallery(){try{const r=await fetch('https://api.github.com/repos/itechedu9/itech-website/contents/gallery?ref=main',{headers:{'Accept':'application/vnd.github+json'},cache:'no-store'});if(!r.ok)throw new Error('Gallery list unavailable: '+r.status);const files=await r.json();const items=files.filter(x=>x.type==='file'&&x.download_url&&/\.(jpe?g|png|webp)$/i.test(x.name));if(!items.length)return;const grid=document.getElementById('galleryGrid');grid.innerHTML='';items.sort((a,b)=>a.name.localeCompare(b.name)).forEach(item=>{const tile=document.createElement('div');tile.className='galleryTile';const img=document.createElement('img');img.src=item.download_url;img.alt=item.name.replace(/[-_]/g,' ').replace(/\.(jpe?g|png|webp)$/i,'');img.loading='lazy';img.decoding='async';const label=document.createElement('div');label.className='tileLabel';label.textContent=item.name.replace(/[-_]/g,' ').replace(/\.(jpe?g|png|webp)$/i,'').replace(/\b\w/g,c=>c.toUpperCase());tile.append(img,label);grid.append(tile)})}catch(e){console.info('Public GitHub gallery could not be loaded:',e.message)}}loadPublicGallery();
+
+/* Course search, category filters and enquiry shortcuts */
+(()=>{
+ const grid=document.getElementById('courseGrid');
+ const search=document.getElementById('courseSearch');
+ const clear=document.getElementById('clearCourseSearch');
+ const filters=[...document.querySelectorAll('.filter-chip')];
+ const cards=[...document.querySelectorAll('.course-card')];
+ const count=document.getElementById('courseCount');
+ const empty=document.getElementById('noCourseResults');
+ if(!grid||!search||!count)return;
+ let active='all';
+ function apply(){
+  const query=search.value.trim().toLowerCase();
+  let visible=0;
+  cards.forEach(card=>{
+   const category=card.dataset.category||'';
+   const text=(card.dataset.search||'')+' '+card.innerText;
+   const matchCategory=active==='all'||category===active;
+   const matchText=!query||text.toLowerCase().includes(query);
+   const show=matchCategory&&matchText;
+   card.hidden=!show;
+   if(show)visible++;
+  });
+  count.textContent=(query||active!=='all')?("Showing "+visible+" of "+cards.length+" learning programmes"):("Showing all "+cards.length+" learning programmes");
+  empty.hidden=visible!==0;
+  clear.classList.toggle('visible',!!search.value);
+ }
+ filters.forEach(btn=>btn.addEventListener('click',()=>{
+  active=btn.dataset.filter||'all';
+  filters.forEach(x=>{const on=x===btn;x.classList.toggle('active',on);x.setAttribute('aria-pressed',String(on))});
+  apply();
+ }));
+ search.addEventListener('input',apply);
+ clear.addEventListener('click',()=>{search.value='';apply();search.focus()});
+ document.querySelectorAll('.course-ask').forEach(btn=>btn.addEventListener('click',()=>{
+  const chosen=btn.dataset.course||'';
+  const select=document.querySelector('#enquiryForm select[name="course"]');
+  const message=document.querySelector('#enquiryForm textarea[name="message"]');
+  if(select){const option=[...select.options].find(o=>o.text.trim()===chosen||o.value===chosen);if(option)select.value=option.value;}
+  if(message&&!message.value.trim())message.value="I would like to know more about "+chosen+". Please share the syllabus, fees and batch details.";
+  document.getElementById('contact')?.scrollIntoView({behavior:window.matchMedia('(prefers-reduced-motion: reduce)').matches?'auto':'smooth'});
+  setTimeout(()=>document.querySelector('#enquiryForm input[name="name"]')?.focus({preventScroll:true}),450);
+ }));
+ apply();
+})();
+
 </script>
 </body></html>
