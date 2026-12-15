@@ -168,6 +168,16 @@ footer .copyright{border-top-color:#ffffff25;color:#d6bda8}
 @media(max-width:650px){.course-explorer{padding:13px;border-radius:17px}.course-filter-row{justify-content:flex-start;flex-wrap:nowrap;overflow-x:auto;padding:2px 0 8px;scrollbar-width:thin}.filter-chip{white-space:nowrap}.course-results-line{font-size:.72rem}.course-results-tip{display:none}.detailed-course-grid{grid-template-columns:1fr;gap:14px}.course-intro{min-height:0}.course-card{padding:19px}.course-footer-cta{display:block;padding:21px}.course-footer-cta .btn{margin-top:15px}}
 @media(prefers-reduced-motion:reduce){.course-card,.metric,.galleryTile img,.heroCampusPhoto{transition:none!important}.course-detail-body{animation:none}}
 
+
+/* Smaller gallery tiles and efficient responsive previews */
+.galleryGrid{grid-auto-rows:150px;gap:12px}
+.galleryTile{border-radius:15px}
+.galleryTile img{width:100%;height:100%;object-fit:cover;display:block}
+.galleryTile .tileLabel{padding:25px 13px 10px;font-size:.86rem}
+.galleryNote{margin-top:12px}
+@media(max-width:900px){.galleryGrid{grid-auto-rows:140px;gap:10px}}
+@media(max-width:560px){.galleryGrid{grid-auto-rows:112px;gap:8px}.galleryTile .tileLabel{font-size:.75rem;padding:20px 9px 8px}}
+
 </style>
 </head>
 <body>
@@ -341,7 +351,7 @@ function details(){const d=new FormData(form);return {name:d.get('name'),phone:d
 function bodyText(o){return `Name: ${o.name}\nMobile: ${o.phone}\nEmail: ${o.email}\nCourse: ${o.course}\nMessage: ${o.message}`}
 form.addEventListener('submit',e=>{e.preventDefault();const o=details();const subject=encodeURIComponent('Course Enquiry - Itech Computer Education');const body=encodeURIComponent(bodyText(o));window.location.href=`mailto:itechedu9@gmail.com?subject=${subject}&body=${body}`});
 document.getElementById('whatsappSend').addEventListener('click',()=>{if(!form.reportValidity())return;const o=details();window.open('https://wa.me/919933018091?text='+encodeURIComponent('Hello Itech Computer Education,\n'+bodyText(o)),'_blank')});
-async function loadPublicGallery(){try{const r=await fetch('https://api.github.com/repos/itechedu9/itech-website/contents/gallery?ref=main',{headers:{'Accept':'application/vnd.github+json'},cache:'no-store'});if(!r.ok)throw new Error('Gallery list unavailable: '+r.status);const files=await r.json();const items=files.filter(x=>x.type==='file'&&x.download_url&&/\.(jpe?g|png|webp)$/i.test(x.name));if(!items.length)return;const grid=document.getElementById('galleryGrid');grid.innerHTML='';items.sort((a,b)=>a.name.localeCompare(b.name)).forEach(item=>{const tile=document.createElement('div');tile.className='galleryTile';const img=document.createElement('img');img.src=item.download_url;img.alt=item.name.replace(/[-_]/g,' ').replace(/\.(jpe?g|png|webp)$/i,'');img.loading='lazy';img.decoding='async';const label=document.createElement('div');label.className='tileLabel';label.textContent=item.name.replace(/[-_]/g,' ').replace(/\.(jpe?g|png|webp)$/i,'').replace(/\b\w/g,c=>c.toUpperCase());tile.append(img,label);grid.append(tile)})}catch(e){console.info('Public GitHub gallery could not be loaded:',e.message)}}loadPublicGallery();
+async function loadPublicGallery(){try{const r=await fetch('https://api.github.com/repos/itechedu9/itech-website/contents/gallery?ref=main',{headers:{'Accept':'application/vnd.github+json'},cache:'no-store'});if(!r.ok)throw new Error('Gallery list unavailable: '+r.status);const files=await r.json();const items=files.filter(x=>x.type==='file'&&x.download_url&&/\.(jpe?g|png|webp)$/i.test(x.name));if(!items.length)return;const grid=document.getElementById('galleryGrid');grid.innerHTML='';items.sort((a,b)=>a.name.localeCompare(b.name)).forEach(item=>{const tile=document.createElement('div');tile.className='galleryTile';const img=document.createElement('img');img.src='https://images.weserv.nl/?url='+encodeURIComponent(item.download_url)+'&w=800&q=72&output=webp&maxage=30d';img.alt=item.name.replace(/[-_]/g,' ').replace(/\.(jpe?g|png|webp)$/i,'');img.loading='lazy';img.decoding='async';img.width=800;img.fetchPriority='low';const label=document.createElement('div');label.className='tileLabel';label.textContent=item.name.replace(/[-_]/g,' ').replace(/\.(jpe?g|png|webp)$/i,'').replace(/\b\w/g,c=>c.toUpperCase());tile.append(img,label);grid.append(tile)})}catch(e){console.info('Public GitHub gallery could not be loaded:',e.message)}}loadPublicGallery();
 
 /* Course search, category filters and enquiry shortcuts */
 (()=>{
